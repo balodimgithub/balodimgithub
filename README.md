@@ -3,21 +3,39 @@
 # Oladimeji Balogun
 
 **Full-stack engineer · Technical founder · Finance student, UNILAG (2027)**
-Software engineering · Applied AI · Quantitative finance
+Software engineering | Research Engineer | Applied AI | Quantitative finance 
 
 📍 Lagos, Nigeria
 
-[![Portfolio]([[[https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE](https://portfoliodev.engineer)](https://portfoliodev.engineer)](https://portfoliodev.engineer))
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/oladimeji-balogun-softwareengineer29/)
 [![Email](https://img.shields.io/badge/Email-reach_out-D14836?logo=gmail&logoColor=white)](mailto:balooladimeji29@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-000000?logo=vercel&logoColor=white)](https://portfoliodev.engineer/))
 
 </div>
 
 ---
 
-## About
+## ABOUT
+## Experience
+I am a developer that has been very passionate about enterprise systems and how it works, I spent three years in AremxyPlug to help understand how financial transactions 
+are handled by Fin-tech organizations, how they handle money, compliance and governance(2023–2026). This experience has given me a leadership experience on how organizations are ran
+through reflecting back on the company's mistakes, and my unknown mistakes at the time.
 
-Developer focused on root-cause solutions, maintainable architecture, and the full application lifecycle: databases, auth, email, hosting, and DNS. Co-Tech Lead at WebDevConstruct. Former Lead Frontend Developer at AremxyPlug (2023–2026).
+## Resilience: 
+I have learnt to know how to build logic on my own, through writing, discussions and bringing propositions for enterprise-suitable solutions on cases and matters such as for  experiences,
+securities and especially scalability
+
+## Mobile and web development peculiar with modern application architectures: 
+I have experience with building with mobile and app development tools, which perform CRUD operations similar to the architecture of mobile applications.
+
+
+## RESEARCH ENGINEER: 
+At WebDevConstruct, I am the lead and pioneer of the Research and strategic analysis of sectors in the economy; I have been practicing and studying about the mathematical and theoretical
+aspects of Artificial intelligence, how AI has evolved from Symbolic to the Neural-Symbolic Reasoning modelling time.
+## Most current Research: 
+The Next Wave of the AI Reasoning Models and its effect on the sectors of the economy.
+[![Substack](https://img.shields.io/badge/Substack-subscribe-FF6719?logo=substack&logoColor=white)]([https://substack.com/@wdcconsult])
+
 
 ---
 
@@ -49,11 +67,10 @@ Education consulting and CBT platform for students.
 
 ## 🏅 Certificates
 
-| Certificate | Axia Africa
-a| 2023 | 
+| Certificate | Issuer | Year | Link |
 |---|---|---|---|
-| `ADD` | `ADD` | `YYYY` | [Verify](https://) |
-| `ADD` | `ADD` | `YYYY` | [Verify](https://) |
+| `PROFESSIONL FRONTEND DEVELOPER` | `AXIA AFRICA` | `2023` | [Verify]([https://drive.google.com/drive/quota]) |
+| `INTERNSHIP` | `AREMXYPLUG` | `2023` | [Verify]([(https://drive.google.com/file/d/1psowjkB8lOIZNl69QGllz5AafiGhYM92/view)] |
 
 ---
 
@@ -75,4 +92,6 @@ a| 2023 |
 
 ## 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOUR-EMAIL)
+[Portfolio](https://portfoliodev.engineer/)) · [Email](mailto:balooladimeji29@gmail.com)
+
+
