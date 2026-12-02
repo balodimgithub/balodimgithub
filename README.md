@@ -17,9 +17,9 @@ Software engineering | Research Engineer | Applied AI | Quantitative finance
 
 ## ABOUT
 ## Experience
-I am a developer that has been very passionate about enterprise systems and how it works, I spent three years in AremxyPlug to help understand how financial transactions 
-are handled by Fin-tech organizations, how they handle money, compliance and governance(2023–2026). This experience has given me a leadership experience on how organizations are ran
-through reflecting back on the company's mistakes, and my unknown mistakes at the time.
+I am a Software Engineer which has been very passionate about enterprise systems and how they work, I spent three years in AremxyPlug to help understand how financial transactions 
+are handled by Fin-tech organizations, how they handle money, compliance and governance(2023–2026). This experience has given me leadership experience on how organizations are run
+through reflecting on the company's mistakes, and my unknown mistakes at the time.
 
 ## Resilience: 
 I have learnt to know how to build logic on my own, through writing, discussions and bringing propositions for enterprise-suitable solutions on cases and matters such as for  experiences,
