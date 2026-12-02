@@ -55,13 +55,13 @@ Education consulting and CBT platform for students.
 | Project | What I did | Stack |
 |---|---|---|
 | **Aora** | Built a mobile app with an Appwrite backend | Expo · React Native · Appwrite |
-| **Web3 project** | Built how users connect and collaborate | `ADD STACK` |
-| **Team management dashboard** | Built the dashboard and kanban boards | Refine · `ADD REST` |
-| **AremxyPlug Admin** | Collaborated on the admin platform | `ADD STACK` |
-| **AremxyPlug V2** | Led the frontend overhaul and production rollout | `ADD STACK` |
-| **WDC_formatt** | AI-assisted academic formatting and PDF generation | Next.js · Prisma · Neon · pdf-lib |
-| **FINSA UNILAG** | Student association site with events and merch store | `ADD STACK` |
-| **Yinka Stitches** | Boutique storefront with WhatsApp ordering | `ADD STACK` |
+| **Web3 project** | Built how users connect and collaborate | `Rect Native, Vite, Tailwind, ` |
+| **Team management dashboard** | Built the dashboard and kanban boards | Refine · `Refine Framework, GraphQL, Refine in-built SQL, Typescript, Netlify ` |
+| **AremxyPlug Admin** | Collaborated on the admin platform | `Javascript and Rest endpoints` |
+| **AremxyPlug V2** | Led the frontend overhaul and production rollout | `Javscript, Rest endpoints, Render, CPanel, termii ` |
+| **WDC_formatt** | AI-assisted academic formatting and PDF generation | Next.js · Prisma · Neon · pdf-lib , Clerk, Google Search Console|
+| **FINSA UNILAG** | Student association site with events and merch store | `Directus, NextJs, Tailwind, ` |
+
 
 ---
 
@@ -69,7 +69,7 @@ Education consulting and CBT platform for students.
 
 | Certificate | Issuer | Year | Link |
 |---|---|---|---|
-| `PROFESSIONL FRONTEND DEVELOPER` | `AXIA AFRICA` | `2023` | [Verify]([https://drive.google.com/drive/quota]) |
+| `PROFESSIONL FRONTEND DEVELOPER` | `AXIA AFRICA` | `2023` | [Verify]([[https://drive.google.com/drive/quota]]) |
 | `INTERNSHIP` | `AREMXYPLUG` | `2023` | [Verify]([(https://drive.google.com/file/d/1psowjkB8lOIZNl69QGllz5AafiGhYM92/view)] |
 
 ---
